@@ -1,0 +1,7 @@
+Login and Register should probably go away after logging in, add LOGOUT.
+
+If a user isn't logged in and plays, (no valid JWT) reject websockets
+make sure there are no console errors
+
+Will there be a play Online/Remote or play Local mode? If online button keep local 1v1 without logging in?
+If there is !getToken disable online match option - log in to play online. 

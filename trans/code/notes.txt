@@ -5,3 +5,5 @@ make sure there are no console errors
 
 Will there be a play Online/Remote or play Local mode? If online button keep local 1v1 without logging in?
 If there is !getToken disable online match option - log in to play online. 
+
+When the play online button is implemented - io(...) code will move out of onMounted.

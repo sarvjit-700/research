@@ -1,11 +1,8 @@
-Login and Register should probably go away after logging in, add LOGOUT.
-
-If a user isn't logged in and plays, (no valid JWT) reject websockets
-make sure there are no console errors
-
-Will there be a play Online/Remote or play Local mode? If online button keep local 1v1 without logging in?
-If there is !getToken disable online match option - log in to play online. 
+Login and Register should probably disappear after logging in, add LOGOUT.
 
 When the play online button is implemented - io(...) code will move out of onMounted.
 
 When a user is playing local and then online, should score reset to 0 in local game.
+
+to look at match stats:
+docker compose exec db psql -U "transcendence" -d "transcendence" -c "SELECT COUNT(*) AS match_count FROM matches; SELECT * FROM matches ORDER BY id DESC LIMIT 10;"
